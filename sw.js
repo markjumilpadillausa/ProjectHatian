@@ -1,8 +1,8 @@
 /* Keeps the app opening without internet. Loads the newest version when online. */
-var CACHE = 'hatian_v1';
+var CACHE = 'hatian_v2';
 var FILES = ['./', './index.html', './manifest.json', './icon192.png', './icon512.png', './iconmaskable.png'];
 self.addEventListener('install', function (e) {
-  e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }));
+  e.waitUntil(caches.open(CACHE).then(function (c) { return Promise.all(FILES.map(function (f) { return c.add(f).catch(function () {}); })); }));
   self.skipWaiting();
 });
 self.addEventListener('activate', function (e) { e.waitUntil(self.clients.claim()); });
