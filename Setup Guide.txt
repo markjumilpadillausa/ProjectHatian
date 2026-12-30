@@ -1,0 +1,44 @@
+HATIAN SETUP GUIDE
+
+PART 1. GOOGLE SHEET (saves all transactions)
+1. Go to sheets.google.com and create a blank sheet. Name it "Hatian".
+2. Click Extensions, then Apps Script.
+3. Delete what is in Code.gs, paste the whole Code.gs file, then Save.
+4. At the top, choose "setup" and click Run. Allow the permissions.
+5. Click Deploy, New deployment, then the gear, then Web app.
+6. Execute as: Me. Who has access: Anyone. Click Deploy.
+7. Copy the Web app URL and send it to Claude. You will get an index.html with the URL already inside.
+
+PART 2. GITHUB PAGES (makes it installable)
+1. In GitHub, create a public repository named Hatian.
+2. Click Add file, Upload files. Upload these 6 files:
+   index.html, manifest.json, sw.js, icon192.png, icon512.png, iconmaskable.png
+3. Go to Settings, Pages. Source: Deploy from a branch. Branch: main. Save.
+4. Wait a few minutes. Your link: https://markjumilpadillausa.github.io/Hatian/
+Do not upload Code.gs or this guide.
+
+PART 3. INSTALL (open the link first)
+Android phone or tablet: Chrome menu (3 dots), then Install app or Add to Home screen.
+iPhone or iPad: Safari, Share button, then Add to Home Screen.
+Laptop or computer: Chrome or Edge, click the install icon in the address bar.
+Mac Safari: File, then Add to Dock.
+
+USING THE APP
+1. Enter PIN 2026.
+2. Type the group name, choose how many people, then type their names.
+3. Add tab: title, amount, who paid, how many are splitting, and tap their names.
+4. History tab: edit, delete, download, or print.
+5. The top shows each name with their total, and the overall expense. Tap a name to see the details.
+6. Balances tab: see who pays whom, choose Paid, Partially paid, or Not yet paid, and add remarks.
+7. Tap Save dashboard as picture, or Picture on a transaction, to save an image.
+
+SHARING WITH FRIENDS (VIEW ONLY)
+1. Choose the group, then tap Share with friends.
+2. Send the link or group code to your friends in your group chat.
+3. They see the dashboard, payment status, and transactions. They cannot edit.
+4. Anyone who has the link or code can view that group. Tap Change code to stop the old one.
+
+NOTES
+Sign in once with internet. After that it also works offline and syncs when you are online.
+To change the PIN: Apps Script, Project Settings, Script Properties, ADMIN_PIN.
+After changing Code.gs: Deploy, Manage deployments, pencil, New version, Deploy.
